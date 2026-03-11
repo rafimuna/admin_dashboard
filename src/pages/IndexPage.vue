@@ -1,13 +1,7 @@
 <template>
-  <q-page class="flex flex-center">
-    <img
-      alt="Quasar logo"
-      src="~assets/quasar-logo-vertical.svg"
-      style="width: 200px; height: 200px"
-    />
-  </q-page>
+  <div class="row q-pa-sm justify-center q-gutter-md">
+    <q-btn flat label="Home" />
+    <q-btn flat label="About" />
+    <q-btn flat label="Contact" />
+  </div>
 </template>
-
-<script setup>
-//
-</script>
